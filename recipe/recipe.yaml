@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.14.1"
+  version: "0.14.2"
 
 package:
   name: qiskit-addon-sqd
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/q/qiskit-addon-sqd/qiskit_addon_sqd-${{ version }}.tar.gz
-  sha256: ab7089ef8587833c19e3399332a288fd1e37dec5aa9f1bf63b2878ca707eab56
+  sha256: 1a58ccfee5f2b4661a3277587856837f20932ad1943ad61fe89e8da5c3e56ba2
 
 build:
   noarch: python
